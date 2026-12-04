@@ -24,3 +24,7 @@ rows = [
     ["state_icon", { token = "tab", fg = "#bac2de" }, { token = "agent", fg = "#cdd6f4" }],
     ["$spacer"],
 ]
+
+[theme]
+name = "solarized"
+auto_switch = false

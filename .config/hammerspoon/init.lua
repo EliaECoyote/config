@@ -59,4 +59,7 @@ spoon.MiroWindowsManager:bindHotkeys({
 })
 
 
+require("edit_in_nvim")
+
+
 hs.alert.show("Hammerspoon config loaded")
